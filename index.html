@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4d8b1">
+    <title>محمصات الأفراح</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- ================= HERO ================= -->
+        <header class="hero">
+            <img src="images/logo.png" alt="لوجو محمصات الأفراح">
+        </header>
+
+        <!-- ================= DELIVERY ================= -->
+        <section class="block">
+            <h2>اطلب ديليفري</h2>
+            <div class="card delivery">
+                <div class="delivery-number">
+                    <span class="label">رقم الديليفري</span>
+                    <span class="number" dir="ltr">01033900390</span>
+                </div>
+                <div class="actions">
+                    <a href="tel:01033900390" class="act call" aria-label="اتصال"><i class="fa-solid fa-phone"></i></a>
+                    <a href="https://wa.me/201033900390" target="_blank" rel="noopener noreferrer" class="act wa" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAYMENT ================= -->
+        <section class="block">
+            <h2>ادفع بسهولة</h2>
+            <div class="stack">
+
+                <a href="https://ipn.eg/S/mohamed.mohamed464964/instapay/5DvdI2" target="_blank" rel="noopener noreferrer" class="card pay instapay">
+                    <span class="pay-icon"><i class="fa-solid fa-bolt"></i></span>
+                    <span class="pay-text">
+                        <span class="pay-name">إنستاباي</span>
+                        <span class="pay-sub" dir="ltr">mohamed.mohamed464964@instapay</span>
+                    </span>
+                    <span class="pay-arrow"><i class="fa-solid fa-chevron-left"></i></span>
+                </a>
+
+                <div class="card pay vodafone">
+                    <span class="pay-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                    <span class="pay-text">
+                        <span class="pay-name">فودافون كاش</span>
+                        <span class="pay-sub" dir="ltr">01022682265</span>
+                    </span>
+                    <button type="button" class="copy-btn" data-copy="01022682265" aria-label="نسخ الرقم">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>نسخ</span>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= SOCIAL ================= -->
+        <section class="block">
+            <h2>تابعنا</h2>
+            <div class="social">
+                <a href="https://www.facebook.com/share/1EVCYKJdN9/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="card soc fb">
+                    <span class="soc-icon"><i class="fa-brands fa-facebook-f"></i></span>
+                    <span>فيسبوك</span>
+                </a>
+                <a href="https://www.tiktok.com/@mohamedalafrah?_r=1&amp;_t=ZS-9Bq1vEZTKtU" target="_blank" rel="noopener noreferrer" class="card soc tt">
+                    <span class="soc-icon"><i class="fa-brands fa-tiktok"></i></span>
+                    <span>تيك توك</span>
+                </a>
+                <a href="https://search.google.com/local/writereview?placeid=ChIJNf76mkYVWBQROACQ-JOxZZM" target="_blank" rel="noopener noreferrer" class="card soc gr">
+                    <span class="soc-icon"><i class="fa-brands fa-google"></i></span>
+                    <span>قيّمنا</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= COPY TOAST ================= -->
+    <div id="toast" class="toast" role="status" aria-live="polite">تم نسخ الرقم</div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
+</html>
